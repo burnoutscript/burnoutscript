@@ -19,8 +19,8 @@
   <use href="#d4" x="102" y="26" class="g" style="animation-delay:0.24s" />
   <text x="268.0" y="18" text-anchor="middle">contribuições no ano</text>
   <use href="#d5" x="198" y="26" class="g" style="animation-delay:0.36s" />
-  <use href="#d0" x="241" y="26" class="g" style="animation-delay:0.48s" />
-  <use href="#d8" x="287" y="26" class="g" style="animation-delay:0.60s" />
+  <use href="#d8" x="241" y="26" class="g" style="animation-delay:0.48s" />
+  <use href="#d0" x="292" y="26" class="g" style="animation-delay:0.60s" />
   <text x="460.0" y="18" text-anchor="middle">repositórios</text>
   <use href="#d0" x="378" y="26" class="g" style="animation-delay:0.72s" />
   <use href="#d1" x="424" y="26" class="g" style="animation-delay:0.84s" />
